@@ -1,0 +1,2 @@
+appSecret: HTLQO7oicYe2G2PS6eGX5gGnAp3PoDON
+appID: cli_a3bfeb6dea7c100e

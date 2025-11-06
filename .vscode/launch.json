@@ -1,0 +1,140 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "envFile": "${workspaceFolder}/SwiftTaskSync-MSTask and Apple Reminder/.env",
+      "name": "Debug SwiftTaskSync-MSTask and Apple Reminder (SwiftTaskSync-MSTask and Apple Reminder)",
+      "program": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder/.build/debug/SwiftTaskSync-MSTask and Apple Reminder",
+      "preLaunchTask": "swift: Build Debug SwiftTaskSync-MSTask and Apple Reminder (SwiftTaskSync-MSTask and Apple Reminder)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "envFile": "${workspaceFolder}/SwiftTaskSync-MSTask and Apple Reminder/.env",
+      "name": "Release SwiftTaskSync-MSTask and Apple Reminder (SwiftTaskSync-MSTask and Apple Reminder)",
+      "program": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder/.build/release/SwiftTaskSync-MSTask and Apple Reminder",
+      "preLaunchTask": "swift: Build Release SwiftTaskSync-MSTask and Apple Reminder (SwiftTaskSync-MSTask and Apple Reminder)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Debug FeishuCrudDemo (SwiftTaskSync-MSTask and Apple Reminder)",
+      "program": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder/.build/debug/FeishuCrudDemo",
+      "preLaunchTask": "swift: Build Debug FeishuCrudDemo (SwiftTaskSync-MSTask and Apple Reminder)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Release FeishuCrudDemo (SwiftTaskSync-MSTask and Apple Reminder)",
+      "program": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder/.build/release/FeishuCrudDemo",
+      "preLaunchTask": "swift: Build Release FeishuCrudDemo (SwiftTaskSync-MSTask and Apple Reminder)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Debug RunMicrosoftToDo (SwiftTaskSync-MSTask and Apple Reminder)",
+      "preLaunchTask": "swift: Build Debug RunMicrosoftToDo (SwiftTaskSync-MSTask and Apple Reminder)",
+      "target": "RunMicrosoftToDo",
+      "configuration": "debug"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Release RunMicrosoftToDo (SwiftTaskSync-MSTask and Apple Reminder)",
+      "preLaunchTask": "swift: Build Release RunMicrosoftToDo (SwiftTaskSync-MSTask and Apple Reminder)",
+      "target": "RunMicrosoftToDo",
+      "configuration": "release"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Debug SwiftTaskSyncMain (SwiftTaskSync-MSTask and Apple Reminder)",
+      "preLaunchTask": "swift: Build Debug SwiftTaskSyncMain (SwiftTaskSync-MSTask and Apple Reminder)",
+      "target": "SwiftTaskSyncMain",
+      "configuration": "debug"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Release SwiftTaskSyncMain (SwiftTaskSync-MSTask and Apple Reminder)",
+      "preLaunchTask": "swift: Build Release SwiftTaskSyncMain (SwiftTaskSync-MSTask and Apple Reminder)",
+      "target": "SwiftTaskSyncMain",
+      "configuration": "release"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Debug debug_task_parsing (SwiftTaskSync-MSTask and Apple Reminder)",
+      "preLaunchTask": "swift: Build Debug debug_task_parsing (SwiftTaskSync-MSTask and Apple Reminder)",
+      "target": "debug_task_parsing",
+      "configuration": "debug"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Release debug_task_parsing (SwiftTaskSync-MSTask and Apple Reminder)",
+      "preLaunchTask": "swift: Build Release debug_task_parsing (SwiftTaskSync-MSTask and Apple Reminder)",
+      "target": "debug_task_parsing",
+      "configuration": "release"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Debug test_task_lists (SwiftTaskSync-MSTask and Apple Reminder)",
+      "program": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder/.build/debug/test_task_lists",
+      "preLaunchTask": "swift: Build Debug test_task_lists (SwiftTaskSync-MSTask and Apple Reminder)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Release test_task_lists (SwiftTaskSync-MSTask and Apple Reminder)",
+      "program": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder/.build/release/test_task_lists",
+      "preLaunchTask": "swift: Build Release test_task_lists (SwiftTaskSync-MSTask and Apple Reminder)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Debug MenuBarSync (SwiftTaskSync-MSTask and Apple Reminder)",
+      "target": "MenuBarSync",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug MenuBarSync (SwiftTaskSync-MSTask and Apple Reminder)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:SwiftTaskSync}/SwiftTaskSync-MSTask and Apple Reminder",
+      "name": "Release MenuBarSync (SwiftTaskSync-MSTask and Apple Reminder)",
+      "target": "MenuBarSync",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release MenuBarSync (SwiftTaskSync-MSTask and Apple Reminder)"
+    }
+  ]
+}
